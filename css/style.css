@@ -7,6 +7,7 @@
 @font-face {
     font-family: 'inter';
     src: url('../font/InterTight-Regular.ttf');
+    
 }
 
 :root {
@@ -221,7 +222,6 @@ h2 {
 
 .banner {
     width: 100%;
-
     background-image: url("../assets/Banner.png");
     background-position: center;
     background-size: cover;
@@ -322,9 +322,7 @@ h2 {
 .projects_row {
     display: flex;
     flex-wrap: nowrap;
-
     width: 100%;
-
     margin-left: -6px;
     margin-right: -6px;
 }
@@ -351,13 +349,9 @@ h2 {
 
 .project_item {
     position: relative;
-
     width: 100%;
-
     overflow: hidden;
-
     margin-bottom: 12px;
-
     box-sizing: border-box;
 }
 
@@ -383,22 +377,13 @@ h2 {
     min-height: 450px;
 }
 
-
-
-
 .project_large {
     min-height: 480px;
 }
 
-
-
-
 .project_tall {
    min-height: 480px;
 }
-
-
-
 
 .project_medium {
     min-height: 140px;
@@ -425,9 +410,7 @@ h2 {
     font-family: "inter";
     font-size: 14px;
     font-weight: 300;
-
     color: #000000;
-
     text-transform: uppercase;
 }
 
@@ -468,32 +451,23 @@ h2 {
     font-size: 18px;
 }
 
-
 /* 
    PROJECT ARROW
  */
 
 .project_arrow {
     position: absolute;
-
     right: 0;
     bottom: 0;
-
     width: 52px;
     height: 52px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     background-color: #ffffff;
-
     color: #000000;
-
     text-decoration: none;
-
     z-index: 3;
-
     transition: 0.3s ease;
 }
 
@@ -513,9 +487,7 @@ h2 {
 
 .projects_button {
     width: 100%;
-
     text-align: center;
-
     padding-top: 5px;
 }
 
@@ -1011,24 +983,17 @@ h2 {
 
 .about_content::before {
     content: "";
-
     position: absolute;
-
     top: 50%;
     left: -220px;
-
     width: 600px;
     height: 600px;
     display: none;
     border: 3px dotted #ffffff;
     border-radius: 50%;
-
     background: transparent;
-
     transform: translateY(-50%);
-
     z-index: -1;
-
     pointer-events: none;
 }
 
@@ -1039,13 +1004,10 @@ h2 {
 
 .about_subtitle {
     margin-bottom: 10px;
-
     font-family: "inter";
     font-size: 14px;
     font-weight: 300;
-
     color: var(--main_color);
-
     text-transform: uppercase;
 }
 
@@ -1056,7 +1018,6 @@ h2 {
 
 .about_content h2 {
     margin-bottom: 40px;
-
     font-family: "inter";
     font-size: 58px;
     font-weight: 300;
@@ -1091,14 +1052,11 @@ h2 {
 
 .about_description {
     max-width: 824px;
-
     margin-bottom: 50px;
-
     font-family: "inter";
     font-size: 14px;
     font-weight: 300;
     line-height: 1.55;
-
     color: #ffffff;
 }
 
@@ -1115,12 +1073,9 @@ h2 {
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     padding-top: 30px;
     padding-bottom: 30px;
-
     border-top: 1px solid #ffffff;
-
     margin-bottom: 50px;
 }
 
@@ -1130,10 +1085,8 @@ h2 {
 
 .about_stat p {
     margin: 0;
-
     font-family: "inter", sans-serif;
     font-weight: 300;
-
     color: #ffffff;
 }
 
@@ -1156,21 +1109,15 @@ h2 {
     justify-content: center;
     align-self: flex-start;
     padding: 14px 24px 14px 24px;
-
     border-radius: 50px;
-
     background-color: var(--main_color);
     color: var(--second_color);
-
     font-family: "inter", sans-serif;
     font-size: 14px;
     font-weight: 400;
-
     text-decoration: none;
     text-transform: uppercase;
-
     white-space: nowrap;
-
     transition:
         background-color 0.3s ease,
         color 0.3s ease;
@@ -1797,7 +1744,6 @@ h2 {
 
 .news_card {
     max-width: 567px;
-    margin-right: 30px;
 }
 
 .news_card:last-child {
